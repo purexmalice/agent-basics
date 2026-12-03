@@ -1,6 +1,6 @@
 # Setup prompt
 
-Open your AI agent inside this folder. Copy everything in the box below and paste it into the chat. Then answer the questions.
+Open your agent inside this folder and say "Set me up." It runs the setup below itself, so you paste nothing. Then answer the questions.
 
 ```
 You're my persistent agent. This folder is your memory. Before anything else, read AGENTS.md and follow it.

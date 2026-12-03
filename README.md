@@ -8,13 +8,13 @@ This is a folder of plain text files. Your AI agent reads them at the start of e
 - Your AI agent reads the rules and notes in it, and writes notes back. You can read, edit or delete any line.
 - Whatever AI tool you open the folder in reads those files, so don't put anything in them you wouldn't tell that tool.
 - It's made by Electric Head (electrichead.ai) and it's free. `AGENTS.md` is the whole set of rules. It's short, so read it first.
-- It works best in an AI tool that can open a folder (Claude Code, Codex and similar). In the regular Claude or ChatGPT app, add the files to a Project and paste updates back yourself.
+- It's built for an agent that can open a folder: [Codex](https://chatgpt.com/download), [Claude Code](https://claude.com/download) or [Grok Build](https://grok.com/product/build). A plain chat can't keep it, so get one of those first. Electric Head's newer kit, First Agent (electrichead.ai/get/agent), sets all of this up for you.
 
 ## Set it up in 2 minutes
 
 1. Drop this whole folder into one project folder. Start small: one folder for one area of your life or work. Keep it out of your home folder.
-2. Open your AI agent (Claude Code, Codex, or anything that reads AGENTS.md or CLAUDE.md) inside that folder.
-3. Open `SETUP-PROMPT.md`, copy the prompt, and paste it into the chat.
+2. Open your agent (Codex, Claude Code, Grok Build, or anything that reads AGENTS.md or CLAUDE.md) inside that folder.
+3. Say: "Set me up." It reads `AGENTS.md` and `SETUP-PROMPT.md` and starts the interview itself.
 
 The agent will ask you a few questions (10 or fewer), then fill in `USER.md`, `SOUL.md` and `MEMORY.md` for you. Answer like you're texting a friend. That's it.
 
@@ -29,7 +29,7 @@ Claude Code looks for a file called `CLAUDE.md`. This kit ships one that points 
 This is the whole point. Your memory isn't the app. Your memory is the folder.
 
 1. Open the new tool (Codex, Claude Code, whatever's next) in the same folder.
-2. Paste this: `Read AGENTS.md and follow it.`
+2. Say: "Read AGENTS.md and follow it."
 3. Done. Same memory, same rules. The new model may word things a little differently.
 
 Codex reads `AGENTS.md` on its own. Claude Code reads `CLAUDE.md`, which points to the same file.
